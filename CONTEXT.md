@@ -1,4 +1,4 @@
-# Contexte — D9-Veveyse
+# Contexte — D-9
 
 Suivi de deux groupes Juniors D-9 (AFF-FFV) pour Team Veveyse : Degré 2 /
 Groupe 8 (Châtel) et Degré 1 / Groupe 4 (Bossonnens) — calendrier, résultats, et un classement calculé puisque la fédération n'en

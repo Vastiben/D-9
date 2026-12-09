@@ -1,11 +1,11 @@
-# D9-Veveyse
+# D-9
 
 Calendriers et classements calculés des Juniors D-9 (AFF-FFV) de Team Veveyse :
 Degré 2 / Groupe 8 (Châtel) et Degré 1 / Groupe 4 (Bossonnens).
 
 **Dashboards publiés** :
-- Degré 2 · Groupe 8 : https://vastiben.github.io/D9-Veveyse/
-- Degré 1 · Groupe 4 : https://vastiben.github.io/D9-Veveyse/degre-1.html
+- Degré 2 · Groupe 8 : https://vastiben.github.io/D-9/
+- Degré 1 · Groupe 4 : https://vastiben.github.io/D-9/degre-1.html
 
 ## Architecture
 
